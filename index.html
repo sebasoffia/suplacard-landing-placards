@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placards a Medida | Suplacard — 48 Años Fabricando Interiores</title>
+  <meta name="description" content="Diseñamos y fabricamos placards a medida con 48 años de experiencia. 6 locales propios, planta de 3.000 m², cobertura nacional. Pedí tu presupuesto sin compromiso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --brown-dark: #3B2F2F;
+      --brown-mid: #6B5545;
+      --brown-warm: #8B7355;
+      --brown-light: #A89279;
+      --beige: #D4C4A8;
+      --cream: #F5F0E8;
+      --white: #FFFFFF;
+      --gray-light: #F7F7F5;
+      --gray-mid: #E8E4DE;
+      --text-primary: #2D2420;
+      --text-secondary: #5A4F47;
+      --text-muted: #8A8078;
+      --accent: #C9A96E;
+      --accent-hover: #B8964F;
+      --shadow-sm: 0 2px 8px rgba(59,47,47,0.08);
+      --shadow-md: 0 8px 30px rgba(59,47,47,0.12);
+      --shadow-lg: 0 20px 60px rgba(59,47,47,0.15);
+      --radius: 12px;
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: var(--text-primary);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+
+    /* ========== NAVBAR ========== */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 0 clamp(1rem, 5vw, 4rem);
+      height: 70px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(59,47,47,0.06);
+      transition: all 0.3s ease;
+    }
+    .navbar.scrolled { box-shadow: var(--shadow-sm); }
+    .navbar-logo {
+      height: 36px;
+      filter: invert(1);
+    }
+    .navbar-cta {
+      background: var(--brown-dark);
+      color: var(--white);
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      letter-spacing: 0.02em;
+    }
+    .navbar-cta:hover { background: var(--brown-mid); transform: translateY(-1px); }
+
+    /* ========== HERO ========== */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-top: 70px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(2rem, 6vw, 6rem);
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cream);
+      color: var(--brown-mid);
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      width: fit-content;
+      margin-bottom: 2rem;
+    }
+    .hero-badge::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+      line-height: 1.1;
+      color: var(--brown-dark);
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+      position: relative;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 1.3vw, 1.15rem);
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      max-width: 480px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .hero-stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      letter-spacing: 0.03em;
+    }
+    .hero-image-wrap {
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-image-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 200px;
+      background: linear-gradient(to top, rgba(59,47,47,0.4), transparent);
+    }
+    .hero-float-card {
+      position: absolute;
+      bottom: 40px;
+      left: 40px;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      padding: 20px 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      max-width: 280px;
+    }
+    .hero-float-card p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .hero-float-card strong {
+      color: var(--brown-dark);
+    }
+
+    /* ========== CTA BUTTONS ========== */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--brown-dark);
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-primary::after {
+      content: '→';
+      transition: transform 0.3s ease;
+    }
+    .btn-primary:hover {
+      background: var(--brown-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(59,47,47,0.25);
+    }
+    .btn-primary:hover::after { transform: translateX(4px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--brown-dark);
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid var(--gray-mid);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .btn-secondary:hover {
+      border-color: var(--brown-dark);
+      background: var(--gray-light);
+    }
+
+    .btn-group { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    /* ========== SOCIAL PROOF BAR ========== */
+    .trust-bar {
+      background: var(--brown-dark);
+      padding: 50px clamp(1rem, 5vw, 4rem);
+      position: relative;
+      overflow: hidden;
+    }
+    .trust-bar::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .trust-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(2rem, 5vw, 5rem);
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+    .trust-item {
+      text-align: center;
+      color: var(--white);
+    }
+    .trust-number {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .trust-label {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ========== SECTION SHARED ========== */
+    .section {
+      padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 5vw, 4rem);
+    }
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 4rem;
+    }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--brown-warm);
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      color: var(--brown-dark);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* ========== PRODUCT SHOWCASE (IMMERSIVE) ========== */
+    .showcase {
+      background: var(--gray-light);
+    }
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .showcase-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      group: true;
+      aspect-ratio: 4/3;
+    }
+    .showcase-card.tall { grid-row: span 2; aspect-ratio: auto; }
+    .showcase-card img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .showcase-card:hover img { transform: scale(1.05); }
+    .showcase-card-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 30px;
+      background: linear-gradient(to top, rgba(43,33,33,0.85) 0%, transparent 100%);
+      color: var(--white);
+      transform: translateY(20px);
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+    .showcase-card:hover .showcase-card-overlay {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .showcase-card-overlay h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+    .showcase-card-overlay p {
+      font-size: 0.85rem;
+      opacity: 0.85;
+      line-height: 1.5;
+    }
+
+    /* ========== JOURNEY / EXPERIENCE SECTION ========== */
+    .journey {
+      background: var(--white);
+      position: relative;
+    }
+    .journey-timeline {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .journey-timeline::before {
+      content: '';
+      position: absolute;
+      left: 32px;
+      top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--beige), var(--accent), var(--beige));
+    }
+    .journey-step {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      position: relative;
+      align-items: flex-start;
+    }
+    .journey-dot {
+      width: 64px; height: 64px;
+      min-width: 64px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      position: relative;
+      z-index: 1;
+      transition: all 0.3s ease;
+    }
+    .journey-step:hover .journey-dot {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 8px rgba(201,169,110,0.1);
+    }
+    .journey-content {
+      background: var(--white);
+      padding: 28px 32px;
+      border-radius: var(--radius);
+      border: 1px solid var(--gray-mid);
+      flex: 1;
+      transition: all 0.3s ease;
+    }
+    .journey-step:hover .journey-content {
+      border-color: var(--beige);
+      box-shadow: var(--shadow-sm);
+    }
+    .journey-content h3 {
+      font-size: 1.15rem;
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+    }
+    .journey-content p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* ========== TESTIMONIALS ========== */
+    .testimonials {
+      background: var(--cream);
+      position: relative;
+      overflow: hidden;
+    }
+    .testimonials::before {
+      content: '"';
+      position: absolute;
+      top: -40px; right: 60px;
+      font-family: 'Playfair Display', serif;
+      font-size: 20rem;
+      color: var(--beige);
+      opacity: 0.4;
+      line-height: 1;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .testimonial-card {
+      background: var(--white);
+      padding: 36px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .testimonial-stars {
+      color: var(--accent);
+      font-size: 1rem;
+      margin-bottom: 16px;
+      letter-spacing: 2px;
+    }
+    .testimonial-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testimonial-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--brown-dark);
+      font-size: 0.9rem;
+    }
+    .testimonial-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--brown-dark);
+    }
+    .testimonial-loc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== CLIENTS LOGOS ========== */
+    .clients-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(2rem, 4vw, 4rem);
+      flex-wrap: wrap;
+      margin-top: 3rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(59,47,47,0.08);
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .client-logo {
+      height: 40px;
+      opacity: 0.5;
+      filter: grayscale(100%);
+      transition: all 0.3s ease;
+    }
+    .client-logo:hover { opacity: 1; filter: grayscale(0%); }
+
+    /* ========== LOCALES ========== */
+    .locales {
+      background: var(--white);
+    }
+    .locales-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .local-card {
+      background: var(--gray-light);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: all 0.3s ease;
+      border: 1px solid transparent;
+      position: relative;
+      overflow: hidden;
+    }
+    .local-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .local-card:hover::before { transform: scaleX(1); }
+    .local-card:hover {
+      border-color: var(--beige);
+      box-shadow: var(--shadow-sm);
+    }
+    .local-icon {
+      font-size: 1.5rem;
+      margin-bottom: 14px;
+    }
+    .local-card h3 {
+      font-size: 1.1rem;
+      color: var(--brown-dark);
+      margin-bottom: 10px;
+    }
+    .local-card p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+    .local-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      background: #25D366;
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .local-whatsapp:hover {
+      background: #1DA851;
+      transform: translateY(-2px);
+    }
+    .local-whatsapp svg {
+      width: 16px; height: 16px;
+    }
+
+    /* ========== DIFFERENTIATOR BANNER ========== */
+    .diff-banner {
+      background: linear-gradient(135deg, var(--brown-dark) 0%, #4A3B30 50%, var(--brown-mid) 100%);
+      padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
+      text-align: center;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+    .diff-banner::before {
+      content: '';
+      position: absolute;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      border: 1px solid rgba(201,169,110,0.15);
+      top: -200px; right: -100px;
+    }
+    .diff-banner h2 {
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      max-width: 800px;
+      margin: 0 auto 1rem;
+      line-height: 1.3;
+    }
+    .diff-banner p {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.75);
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      line-height: 1.6;
+    }
+    .diff-banner .btn-primary {
+      background: var(--accent);
+      color: var(--brown-dark);
+    }
+    .diff-banner .btn-primary:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 10px 30px rgba(201,169,110,0.3);
+    }
+
+    /* ========== FORM / CTA SECTION ========== */
+    .cta-section {
+      background: var(--gray-light);
+      position: relative;
+    }
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: center;
+    }
+    .cta-text h2 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      color: var(--brown-dark);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+    .cta-text p {
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .cta-benefits {
+      list-style: none;
+    }
+    .cta-benefits li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+    .cta-benefits li::before {
+      content: '✓';
+      width: 28px; height: 28px;
+      min-width: 28px;
+      background: var(--cream);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.8rem;
+    }
+
+    .form-card {
+      background: var(--white);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .form-card::before {
+      content: '';
+      position: absolute;
+      top: -2px; left: -2px; right: -2px; bottom: -2px;
+      background: linear-gradient(135deg, var(--accent), var(--beige), var(--brown-light));
+      border-radius: 18px;
+      z-index: -1;
+    }
+    .form-title {
+      font-size: 1.3rem;
+      text-align: center;
+      margin-bottom: 8px;
+      color: var(--brown-dark);
+    }
+    .form-subtitle {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    /* ========== FORM STEPS ========== */
+    .form-steps {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .form-step-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--gray-mid);
+      transition: all 0.3s ease;
+    }
+    .form-step-dot.active {
+      background: var(--accent);
+      width: 30px;
+      border-radius: 5px;
+    }
+    .form-step {
+      display: none;
+    }
+    .form-step.active {
+      display: block;
+      animation: fadeSlide 0.4s ease;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateX(20px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid var(--gray-mid);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-family: 'Inter', sans-serif;
+      color: var(--text-primary);
+      background: var(--white);
+      transition: all 0.3s ease;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(201,169,110,0.12);
+    }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+
+    /* ========== OPTION CARDS (FORM) ========== */
+    .option-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .option-card {
+      position: relative;
+      cursor: pointer;
+    }
+    .option-card input {
+      position: absolute;
+      opacity: 0;
+      width: 0; height: 0;
+    }
+    .option-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 20px 14px;
+      border: 2px solid var(--gray-mid);
+      border-radius: var(--radius);
+      text-align: center;
+      transition: all 0.3s ease;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .option-label .option-emoji {
+      font-size: 1.8rem;
+    }
+    .option-card input:checked + .option-label {
+      border-color: var(--accent);
+      background: rgba(201,169,110,0.06);
+      color: var(--brown-dark);
+      font-weight: 600;
+    }
+    .option-card input:checked + .option-label .option-emoji {
+      transform: scale(1.15);
+    }
+
+    .form-nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .form-nav .btn-back {
+      flex: 0 0 auto;
+      background: var(--gray-light);
+      color: var(--text-secondary);
+      padding: 14px 24px;
+      border-radius: 50px;
+      border: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .form-nav .btn-back:hover { background: var(--gray-mid); }
+    .form-nav .btn-next,
+    .form-nav .btn-submit {
+      flex: 1;
+      background: var(--brown-dark);
+      color: var(--white);
+      padding: 14px 24px;
+      border-radius: 50px;
+      border: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .form-nav .btn-next:hover,
+    .form-nav .btn-submit:hover {
+      background: var(--brown-mid);
+      transform: translateY(-1px);
+    }
+    .btn-submit {
+      background: var(--accent) !important;
+      color: var(--brown-dark) !important;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--brown-dark);
+      color: rgba(255,255,255,0.6);
+      padding: 50px clamp(1rem, 5vw, 4rem) 30px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-logo {
+      height: 30px;
+      filter: brightness(0) invert(1);
+      opacity: 0.7;
+    }
+    .footer p {
+      font-size: 0.82rem;
+    }
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-size: 0.82rem;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* ========== FLOATING WHATSAPP ========== */
+    .float-wa {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      width: 60px; height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+    .float-wa:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 30px rgba(37,211,102,0.5);
+    }
+    .float-wa svg { width: 30px; height: 30px; fill: white; }
+
+    /* ========== SUCCESS MESSAGE ========== */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .form-success.show { display: block; animation: fadeSlide 0.4s ease; }
+    .form-success .success-icon {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+    .form-success h3 {
+      font-size: 1.3rem;
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+    }
+    .form-success p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1024px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-image-wrap {
+        height: 50vh;
+        order: -1;
+      }
+      .hero-content { padding: 2rem; }
+      .hero-float-card { bottom: 20px; left: 20px; right: 20px; max-width: none; }
+      .showcase-grid { grid-template-columns: 1fr 1fr; }
+      .showcase-card.tall { grid-row: auto; aspect-ratio: 4/3; }
+      .testimonial-grid { grid-template-columns: 1fr; max-width: 500px; }
+      .locales-grid { grid-template-columns: repeat(2, 1fr); }
+      .cta-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    @media (max-width: 640px) {
+      .navbar { height: 60px; padding: 0 16px; }
+      .navbar-cta { padding: 8px 16px; font-size: 0.78rem; }
+      .hero-content { padding: 1.5rem; }
+      .hero-stats { gap: 1.5rem; }
+      .hero-stat-number { font-size: 1.8rem; }
+      .hero-image-wrap { height: 40vh; }
+      .hero-float-card { display: none; }
+      .btn-group { flex-direction: column; }
+      .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+      .trust-inner { gap: 1.5rem; }
+      .showcase-grid { grid-template-columns: 1fr; }
+      .locales-grid { grid-template-columns: 1fr; }
+      .form-card { padding: 24px; }
+      .option-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: column; text-align: center; }
+      .journey-timeline::before { left: 20px; }
+      .journey-dot { width: 40px; height: 40px; min-width: 40px; font-size: 1rem; }
+      .journey-content { padding: 20px; }
+      .section { padding: clamp(3rem, 6vw, 5rem) 1rem; }
+    }
+
+    /* ========== SCROLL ANIMATIONS ========== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <img src="https://www.suplacard.com/home/img/su-placard.svg" alt="Suplacard" class="navbar-logo">
+    <a href="#cotizar" class="navbar-cta" onclick="openForm()">Cotizá tu placard →</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">Cobertura nacional</span>
+      <h1>Tu placard <em>a medida</em>,<br>fabricado con 48 años de experiencia</h1>
+      <p class="hero-sub">La red más grande de Argentina en interiores de placard: 6 locales propios, franquicias en todo el país y una planta de producción de 3.000 m².</p>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-number">48</div>
+          <div class="hero-stat-label">Años de trayectoria</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">3.000</div>
+          <div class="hero-stat-label">m² de planta propia</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">60+</div>
+          <div class="hero-stat-label">Proyectos corporativos</div>
+        </div>
+      </div>
+      <div class="btn-group">
+        <a href="#cotizar" class="btn-primary" onclick="openForm()">Quiero cotizar con ustedes</a>
+        <a href="#catalogo" class="btn-secondary">Ver catálogo</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="https://www.suplacard.com/home/img/slider/slider2.jpg" alt="Placard a medida Suplacard - vestidor moderno con iluminación interior" loading="eager">
+      <div class="hero-image-overlay"></div>
+      <div class="hero-float-card">
+        <p><strong>La única empresa</strong> de interiores de placard con cobertura nacional a través de locales propios, franquicias y distribuidores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <div class="trust-number">48</div>
+        <div class="trust-label">Años fabricando</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-number">6</div>
+        <div class="trust-label">Locales propios</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-number">3.000 m²</div>
+        <div class="trust-label">Planta de producción</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-number">60+</div>
+        <div class="trust-label">Proyectos corporativos</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-number">100%</div>
+        <div class="trust-label">Fabricación propia</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SHOWCASE -->
+  <section class="section showcase" id="catalogo">
+    <div class="section-header reveal">
+      <span class="section-label">Catálogo de placards</span>
+      <h2 class="section-title">Cada espacio es único.<br>Cada placard también.</h2>
+      <p class="section-desc">Diseñamos interiores que se adaptan a tu forma de vivir. Materiales premium, herrajes importados y terminaciones de primera.</p>
+    </div>
+    <div class="showcase-grid">
+      <div class="showcase-card tall reveal">
+        <img src="https://www.suplacard.com/home/img/slider/slider1.jpg" alt="Vestidor amplio con cajones e iluminación LED" loading="lazy">
+        <div class="showcase-card-overlay">
+          <h3>Vestidores Walk-in</h3>
+          <p>Espacios abiertos con iluminación integrada, cajones con guías de cierre suave y barras regulables.</p>
+        </div>
+      </div>
+      <div class="showcase-card reveal">
+        <img src="https://www.suplacard.com/home/img/catalogo/placard.jpg" alt="Placard con puertas corredizas en melamina madera" loading="lazy">
+        <div class="showcase-card-overlay">
+          <h3>Puertas Corredizas</h3>
+          <p>Maximizá el espacio con sistemas deslizantes silenciosos y rieles de aluminio reforzado.</p>
+        </div>
+      </div>
+      <div class="showcase-card reveal">
+        <img src="https://www.suplacard.com/home/img/catalogo/vestidores.jpg" alt="Interior de placard con zapatero y estantes organizadores" loading="lazy">
+        <div class="showcase-card-overlay">
+          <h3>Interiores Personalizados</h3>
+          <p>Zapateros, joyeros, pantaloneros y accesorios que organizan cada centímetro.</p>
+        </div>
+      </div>
+      <div class="showcase-card reveal">
+        <img src="https://www.suplacard.com/home/img/catalogo/accesorios.jpg" alt="Accesorios de interior de placard - organizadores premium" loading="lazy">
+        <div class="showcase-card-overlay">
+          <h3>Dormitorios</h3>
+          <p>Frentes que integran con la estética de tu habitación. Lacados, melaminas y combinaciones exclusivas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY: HOW IT WORKS -->
+  <section class="section journey">
+    <div class="section-header reveal">
+      <span class="section-label">Tu experiencia</span>
+      <h2 class="section-title">De la idea al placard perfecto</h2>
+      <p class="section-desc">Un proceso simple, transparente y acompañado por profesionales en cada paso.</p>
+    </div>
+    <div class="journey-timeline">
+      <div class="journey-step reveal">
+        <div class="journey-dot">💬</div>
+        <div class="journey-content">
+          <h3>1. Contanos cómo es tu espacio</h3>
+          <p>Completá el formulario o visitá uno de nuestros 6 locales. Un asesor te escucha, entiende tus necesidades y toma las medidas exactas.</p>
+        </div>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-dot">✏️</div>
+        <div class="journey-content">
+          <h3>2. Diseñamos juntos tu placard</h3>
+          <p>Creamos un proyecto a medida con renders 3D para que veas el resultado antes de fabricar. Elegís materiales, colores y accesorios.</p>
+        </div>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-dot">🏭</div>
+        <div class="journey-content">
+          <h3>3. Fabricamos en nuestra planta</h3>
+          <p>Tu placard se produce en nuestros 3.000 m² de planta propia con maquinaria de última generación. Control de calidad pieza por pieza.</p>
+        </div>
+      </div>
+      <div class="journey-step reveal">
+        <div class="journey-dot">🏠</div>
+        <div class="journey-content">
+          <h3>4. Instalamos y te entregamos llave en mano</h3>
+          <p>Nuestro equipo profesional instala en tu hogar. Garantía completa en estructura, herrajes y terminaciones.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFFERENTIATOR BANNER -->
+  <section class="diff-banner reveal">
+    <h2>La única empresa de interiores de placard con cobertura nacional</h2>
+    <p>Locales propios, franquicias y distribuidores en todo el país. Donde estés, llegamos con la misma calidad y respaldo de fábrica.</p>
+    <a href="#cotizar" class="btn-primary" onclick="openForm()">Pedí tu presupuesto sin compromiso</a>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials">
+    <div class="section-header reveal">
+      <span class="section-label">Clientes satisfechos</span>
+      <h2 class="section-title">Más de 60 proyectos<br>corporativos entregados</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Hicieron el vestidor de nuestro dormitorio y superó todas las expectativas. El diseño aprovechó cada rincón y la calidad de las terminaciones es impecable."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">ML</div>
+          <div>
+            <div class="testimonial-name">María Laura G.</div>
+            <div class="testimonial-loc">Nordelta, Buenos Aires</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Equipamos las 40 habitaciones del apart-hotel con placards Suplacard. Cumplieron en tiempo, presupuesto y calidad. Excelente trato comercial."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RC</div>
+          <div>
+            <div class="testimonial-name">Roberto C.</div>
+            <div class="testimonial-loc">Proyecto Corporativo, CABA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Buscábamos algo a medida para un espacio irregular y nos resolvieron todo. Desde la visita hasta la instalación, un proceso impecable."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SF</div>
+          <div>
+            <div class="testimonial-name">Soledad F.</div>
+            <div class="testimonial-loc">Palermo, Buenos Aires</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="clients-logos reveal">
+      <img src="https://www.suplacard.com/home/img/empresas/banco-provincia.jpg" alt="Banco Provincia" class="client-logo">
+      <img src="https://www.suplacard.com/home/img/empresas/highland.jpg" alt="Highland Park" class="client-logo">
+      <img src="https://www.suplacard.com/home/img/empresas/nordelta.jpg" alt="Nordelta" class="client-logo">
+      <img src="https://www.suplacard.com/home/img/empresas/criba.jpg" alt="CRIBA" class="client-logo">
+      <img src="https://www.suplacard.com/home/img/empresas/cardales.jpg" alt="Cardales" class="client-logo">
+      <img src="https://www.suplacard.com/home/img/empresas/olivos-golf.jpg" alt="Olivos Golf Club" class="client-logo">
+    </div>
+  </section>
+
+  <!-- LOCALES -->
+  <section class="section locales">
+    <div class="section-header reveal">
+      <span class="section-label">Nuestros locales</span>
+      <h2 class="section-title">6 puntos en Buenos Aires<br>para atenderte personalmente</h2>
+    </div>
+    <div class="locales-grid">
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>Belgrano</h3>
+        <p>Migueletes Av. Crespo 1198, C1429CRH</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20Belgrano)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>Floresta</h3>
+        <p>Membrillar Avenida 4517, C1407BWG</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20Floresta)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>La Tablada</h3>
+        <p>Agüero 51, La Tablada</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20La%20Tablada)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>Martínez</h3>
+        <p>Av. Santa Fe 2465, Martínez</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20Mart%C3%ADnez)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>Lomas de Zamora</h3>
+        <p>Colombres 498, Lomas de Zamora</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20Lomas%20de%20Zamora)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="local-card reveal">
+        <div class="local-icon">📍</div>
+        <h3>Palermo</h3>
+        <p>Scalabrini Ortiz 3091, Palermo</p>
+        <p>Lun a Vie: 9 a 18hs — Sáb: 10 a 14hs</p>
+        <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20(local%20Palermo)" class="local-whatsapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FORM SECTION -->
+  <section class="section cta-section" id="cotizar">
+    <div class="cta-grid">
+      <div class="cta-text reveal">
+        <h2>Diseñemos juntos el placard que tu hogar merece</h2>
+        <p>Contanos sobre tu espacio y tus necesidades. Un asesor especializado te va a contactar para diseñar la solución perfecta para vos.</p>
+        <ul class="cta-benefits">
+          <li>Presupuesto sin compromiso</li>
+          <li>Visita a domicilio para tomar medidas</li>
+          <li>Diseño 3D antes de fabricar</li>
+          <li>Fabricación 100% propia, sin terceros</li>
+          <li>Instalación profesional incluida</li>
+          <li>Garantía en estructura y herrajes</li>
+        </ul>
+      </div>
+      <div class="form-card reveal" id="formCard">
+        <h3 class="form-title">Quiero cotizar con ustedes</h3>
+        <p class="form-subtitle">Te hacemos unas preguntas rápidas para prepararte la mejor propuesta</p>
+
+        <div class="form-steps" id="formSteps">
+          <div class="form-step-dot active" data-step="1"></div>
+          <div class="form-step-dot" data-step="2"></div>
+          <div class="form-step-dot" data-step="3"></div>
+        </div>
+
+        <form id="leadForm" onsubmit="submitForm(event)">
+
+          <!-- STEP 1: Lifestyle -->
+          <div class="form-step active" id="step1">
+            <div class="form-group">
+              <label>¿Qué querés mejorar en tu hogar?</label>
+              <div class="option-grid">
+                <label class="option-card">
+                  <input type="radio" name="objetivo" value="Más orden y organización" required>
+                  <span class="option-label"><span class="option-emoji">🗂️</span>Más orden y organización</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="objetivo" value="Renovar el look del dormitorio">
+                  <span class="option-label"><span class="option-emoji">✨</span>Renovar el look del dormitorio</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="objetivo" value="Aprovechar mejor el espacio">
+                  <span class="option-label"><span class="option-emoji">📐</span>Aprovechar mejor el espacio</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="objetivo" value="Quiero un vestidor soñado">
+                  <span class="option-label"><span class="option-emoji">👗</span>Quiero un vestidor soñado</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>¿Qué estilo te representa más?</label>
+              <div class="option-grid">
+                <label class="option-card">
+                  <input type="radio" name="estilo" value="Moderno y minimalista" required>
+                  <span class="option-label"><span class="option-emoji">🔲</span>Moderno y minimalista</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="estilo" value="Cálido y acogedor">
+                  <span class="option-label"><span class="option-emoji">🪵</span>Cálido y acogedor</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="estilo" value="Clásico y elegante">
+                  <span class="option-label"><span class="option-emoji">🏛️</span>Clásico y elegante</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="estilo" value="No estoy seguro, quiero asesoramiento">
+                  <span class="option-label"><span class="option-emoji">💡</span>Quiero asesoramiento</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-next" onclick="nextStep(2)">Siguiente →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Product details -->
+          <div class="form-step" id="step2">
+            <div class="form-group">
+              <label>¿Qué tipo de producto te interesa?</label>
+              <div class="option-grid">
+                <label class="option-card">
+                  <input type="radio" name="producto" value="Placard con puertas corredizas" required>
+                  <span class="option-label"><span class="option-emoji">🚪</span>Puertas corredizas</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="producto" value="Placard con puertas batientes">
+                  <span class="option-label"><span class="option-emoji">📖</span>Puertas batientes</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="producto" value="Vestidor walk-in">
+                  <span class="option-label"><span class="option-emoji">👔</span>Vestidor walk-in</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="producto" value="Interior de placard existente">
+                  <span class="option-label"><span class="option-emoji">📦</span>Interior de placard</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>¿Tenés medidas aproximadas?</label>
+              <input type="text" name="medidas" placeholder="Ej: 2.40m de ancho x 2.60m de alto (opcional)">
+            </div>
+            <div class="form-group">
+              <label>Sucursal más cercana</label>
+              <select name="sucursal" required>
+                <option value="">Seleccioná una sucursal</option>
+                <option value="Belgrano">Belgrano</option>
+                <option value="Floresta">Floresta</option>
+                <option value="La Tablada">La Tablada</option>
+                <option value="Martínez">Martínez</option>
+                <option value="Lomas de Zamora">Lomas de Zamora</option>
+                <option value="Palermo">Palermo</option>
+              </select>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-back" onclick="prevStep(1)">← Atrás</button>
+              <button type="button" class="btn-next" onclick="nextStep(3)">Siguiente →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Contact -->
+          <div class="form-step" id="step3">
+            <div class="form-group">
+              <label>Tu nombre</label>
+              <input type="text" name="nombre" placeholder="¿Cómo te llamás?" required>
+            </div>
+            <div class="form-group">
+              <label>Tu teléfono</label>
+              <input type="tel" name="telefono" placeholder="Ej: 11 2345 6789" required>
+            </div>
+            <div class="form-group">
+              <label>Tu email (opcional)</label>
+              <input type="email" name="email" placeholder="para enviarte el presupuesto">
+            </div>
+            <div class="form-group">
+              <label>¿Algo más que quieras contarnos?</label>
+              <textarea name="comentarios" placeholder="Detalles sobre tu espacio, materiales que te gustan, presupuesto estimado..."></textarea>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-back" onclick="prevStep(2)">← Atrás</button>
+              <button type="submit" class="btn-submit">Quiero que me contacten ✓</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>¡Recibimos tu consulta!</h3>
+          <p>Un asesor de la sucursal que elegiste te va a contactar en las próximas horas para avanzar con tu proyecto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <img src="https://www.suplacard.com/home/img/su-placard.svg" alt="Suplacard" class="footer-logo">
+      <p>© 2026 Suplacard — 48 años fabricando interiores a medida</p>
+      <div class="footer-links">
+        <a href="https://suplacard.com" target="_blank">Web principal</a>
+        <a href="#cotizar" onclick="openForm()">Cotizar</a>
+        <a href="tel:+541131318063">Llamar</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/5491131318063?text=Hola,%20quiero%20consultar%20por%20placards%20a%20medida" class="float-wa" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Multi-step form
+    let currentStep = 1;
+
+    function updateSteps() {
+      document.querySelectorAll('.form-step').forEach(s => s.classList.remove('active'));
+      document.getElementById('step' + currentStep).classList.add('active');
+      document.querySelectorAll('.form-step-dot').forEach(d => {
+        d.classList.toggle('active', parseInt(d.dataset.step) === currentStep);
+      });
+    }
+
+    function nextStep(step) {
+      currentStep = step;
+      updateSteps();
+    }
+
+    function prevStep(step) {
+      currentStep = step;
+      updateSteps();
+    }
+
+    function openForm() {
+      const section = document.getElementById('cotizar');
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function submitForm(e) {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+      const data = Object.fromEntries(formData.entries());
+      console.log('Lead data:', data);
+
+      // Hide form, show success
+      document.getElementById('leadForm').style.display = 'none';
+      document.getElementById('formSteps').style.display = 'none';
+      document.querySelector('.form-subtitle').style.display = 'none';
+      document.getElementById('formSuccess').classList.add('show');
+
+      // Here you would POST to your webhook/CRM
+      // fetch('/api/lead', { method: 'POST', body: JSON.stringify(data), headers: { 'Content-Type': 'application/json' } });
+    }
+  </script>
+
+</body>
+</html>
